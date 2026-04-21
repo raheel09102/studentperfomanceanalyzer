@@ -1,0 +1,4 @@
+rollNo,branch,usn,studentFullName,studentCollegeId,studentMailId,fatherName,fatherMobileNumber,fatherMailId
+101,Computer Science,CS21001,John Doe,JD2021CS,john.doe@college.edu,John Doe Sr.,9876543210,johndoesr@gmail.com
+102,Information Science,IS21002,Jane Smith,JS2021IS,jane.smith@college.edu,Robert Smith,9876543211,robert.smith@gmail.com
+103,Electronics,EC21003,Michael Johnson,MJ2021EC,michael.j@college.edu,William Johnson,9876543212,william.j@gmail.com 

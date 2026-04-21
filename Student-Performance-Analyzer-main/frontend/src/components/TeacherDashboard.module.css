@@ -1,0 +1,54 @@
+.dashboardContainer {
+  min-height: 100vh;
+  padding: 2rem 0;
+  background-color: #f5f5f5;
+}
+
+.header {
+  margin-bottom: 2rem;
+}
+
+.actionButton {
+  margin-right: 1rem;
+  margin-bottom: 1rem;
+}
+
+.formControl {
+  min-width: 200px;
+}
+
+.tableContainer {
+  margin-top: 1rem;
+}
+
+.accordionSection {
+  margin-bottom: 1rem;
+}
+
+.chartContainer {
+  height: 400px;
+  width: 100%;
+  margin-bottom: 2rem;
+}
+
+/* Dark mode styles */
+.darkMode {
+  background-color: #121212;
+  color: #fff;
+}
+
+.darkMode .paper {
+  background-color: #1e1e1e;
+}
+
+/* Responsive styles */
+@media (max-width: 600px) {
+  .dashboardContainer {
+    padding: 1rem;
+  }
+  
+  .actionButton {
+    width: 100%;
+    margin-right: 0;
+  }
+} 
